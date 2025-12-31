@@ -138,7 +138,7 @@
 
     function sortear() {
       const ganador = participantes[Math.floor(Math.random() * participantes.length)];
-      document.getElementById("resultado").textContent = `🎊 ¡Felicidades ${ganador.nombre} Esperamos que disfrutes de tu premio! 🎊`;
+      document.getElementById("resultado").textContent = `🎊 ¡Felicidades ${ganador.nombre} (${ganador.agencia}) Esperamos que disfrutes de tu premio! 🎊`;
 
       confetti({
         particleCount: 150,
